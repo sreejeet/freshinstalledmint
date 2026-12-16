@@ -43,5 +43,6 @@ export PS1="\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\
 alias of="xdg-open $1"
 alias nvrun="__NV_PRIME_RENDER_OFFLOAD=1 __GLX_VENDOR_LIBRARY_NAME=nvidia $1"
 alias gb="git branch -vv"
+alias lsdu="find . -maxdepth 1 -mindepth 1 -printf \"%p\0\" | sudo xargs -0 du -sh | sort -rh"
 ' >> ~/.bashrc
 ```
